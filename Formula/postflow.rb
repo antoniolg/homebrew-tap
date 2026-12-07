@@ -5,20 +5,20 @@
 class Postflow < Formula
   desc "CLI for PostFlow publishing workflows."
   homepage "https://github.com/antoniolg/postflow"
-  version "0.8.3"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/antoniolg/postflow/releases/download/v0.8.3/postflow_0.8.3_darwin_amd64.tar.gz"
-      sha256 "7420c7f96e7174de5d14704e6c48339fd96c6a524930ae4f79c25a301d07c903"
+      url "https://github.com/antoniolg/postflow/releases/download/v0.9.0/postflow_0.9.0_darwin_amd64.tar.gz"
+      sha256 "2ea0eed992b3c60ac7279ced4d345caa8e26db5e5488732d5ac2870f8b010437"
 
       def install
         bin.install "postflow"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/antoniolg/postflow/releases/download/v0.8.3/postflow_0.8.3_darwin_arm64.tar.gz"
-      sha256 "00c4753db3f2efed89407c73702f25d694d34affde08d5a2db6bb60d212b6532"
+      url "https://github.com/antoniolg/postflow/releases/download/v0.9.0/postflow_0.9.0_darwin_arm64.tar.gz"
+      sha256 "ff89cc16031f45c52b0996d6e8769644e4fbdf337efb919c0e8a77ed320dadff"
 
       def install
         bin.install "postflow"
@@ -28,16 +28,16 @@ class Postflow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/antoniolg/postflow/releases/download/v0.8.3/postflow_0.8.3_linux_amd64.tar.gz"
-      sha256 "06c31563ac0e7d5734a4f5969accfa2fe03b2b663700922ce289c840f6bf3b40"
+      url "https://github.com/antoniolg/postflow/releases/download/v0.9.0/postflow_0.9.0_linux_amd64.tar.gz"
+      sha256 "8fcd1aec86dae5be1c97aa102028f680025a0037b356f8ecc71c39793ebdfba5"
 
       def install
         bin.install "postflow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/antoniolg/postflow/releases/download/v0.8.3/postflow_0.8.3_linux_arm64.tar.gz"
-      sha256 "69bc49bcd3f9a7d0390bb46e5919743e0ef7e2471ad52af97100581aea8c4453"
+      url "https://github.com/antoniolg/postflow/releases/download/v0.9.0/postflow_0.9.0_linux_arm64.tar.gz"
+      sha256 "28a39cca34fce8b4423ebb6350f6459dfd0287a10647c71f09953fbcde6af9f3"
 
       def install
         bin.install "postflow"
